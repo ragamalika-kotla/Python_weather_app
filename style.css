@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #4facfe 100%);
+  color: #ffffff;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  padding: 1.75rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.search-box {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input, select, button {
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: none;
+  font-size: 0.95rem;
+}
+
+input {
+  flex: 1;
+  outline: none;
+}
+
+select {
+  background: #ffffff;
+  cursor: pointer;
+}
+
+button {
+  background: #ff9f43;
+  color: #1a1a1a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #ffbe76;
+}
+
+.status {
+  text-align: center;
+  font-size: 0.9rem;
+  min-height: 1.2rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.current-box {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.temp {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin: 0.4rem 0;
+}
+
+.details {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+.day-card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 0.75rem 0.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.day-card strong {
+  display: block;
+  margin-bottom: 0.35rem;
+}
