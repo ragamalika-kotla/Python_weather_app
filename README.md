@@ -1,18 +1,21 @@
-# Python Weather App
+# Weather Forecast
 
-A command-line weather application built in Python using the free **Open-Meteo** API (no API key required).
+A weather forecast project featuring both a responsive browser web app (hosted on GitHub Pages) and a command-line Python script, powered by the free Open-Meteo API with no API key required.
+
+**Live Demo:** [https://ragamalika-kotla.github.io/Python_weather_app/](https://ragamalika-kotla.github.io/Python_weather_app/)
 
 ## Features
-- Search weather by city name using geocoding
-- Displays current temperature, humidity, and wind speed
-- Switch between **Celsius (°C)** and **Fahrenheit (°F)**
-- Shows a **3-day forecast** with daily high and low temperatures
+- Search weather by city name using Open-Meteo geocoding
+- Displays current temperature, humidity, wind speed, and weather conditions
+- Switch between Celsius (`°C`) and Fahrenheit (`°F`)
+- Shows a 3-day daily temperature forecast
 
-## Requirements
-- Python 3.x
-- `requests` library
+## Project Structure
+- `index.html`, `style.css`, `script.js` — Responsive glassmorphic web interface
+- `Weather.py` — Command-line Python version
 
-## How to Run
+## Running the Python Script
 1. Install dependencies:
    ```bash
    pip install requests
+   
