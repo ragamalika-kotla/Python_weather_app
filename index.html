@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weather App</title>
+  <title>Weather Forecast</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="sky-clouds" aria-hidden="true">
+    <span class="cloud c1"></span>
+    <span class="cloud c2"></span>
+    <span class="cloud c3"></span>
+  </div>
+
   <main class="card">
     <h1>Weather Forecast</h1>
+
     <div class="search-box">
-      <input type="text" id="cityInput" placeholder="Enter city name (e.g. Visakhapatnam)" />
-      <select id="unitSelect">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <select id="unitSelect" aria-label="Temperature Unit">
         <option value="celsius">°C</option>
         <option value="fahrenheit">°F</option>
       </select>
@@ -20,16 +27,25 @@
 
     <p id="statusMsg" class="status"></p>
 
-    <section id="weatherResult" class="hidden">
-      <div class="current-box">
-        <h2 id="cityName"></h2>
-        <p class="temp" id="currentTemp"></p>
-        <div class="details">
-          <span id="humidity"></span>
-          <span id="windSpeed"></span>
-        </div>
-      </div>
+    <section class="main-display">
+      <h2 id="cityName">Check Live Weather</h2>
+      <div id="weatherIcon" class="weather-icon">⛅</div>
+      <div id="currentTemp" class="temp">--°C</div>
+      <p id="conditionText" class="condition">Type a city above to begin</p>
+    </section>
 
+    <section class="stats-grid">
+      <div class="stat-box">
+        <span class="stat-label">Humidity</span>
+        <strong id="humidity" class="stat-value">--%</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Wind Speed</span>
+        <strong id="windSpeed" class="stat-value">-- km/h</strong>
+      </div>
+    </section>
+
+    <section id="forecastSection" class="forecast-section hidden">
       <h3>3-Day Forecast</h3>
       <div id="forecastList" class="forecast-grid"></div>
     </section>
